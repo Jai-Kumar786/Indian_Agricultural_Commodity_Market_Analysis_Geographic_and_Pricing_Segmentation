@@ -1,0 +1,21 @@
+commodity,Transaction_Count,Avg_Price_INR,State_Presence
+Onion,413,1613.34,22
+Potato,405,1091.91,23
+Tomato,397,2746.06,25
+Brinjal,368,1875.48,22
+Green Chilli,335,3282.37,22
+Wheat,321,1953.71,12
+Bhindi(Ladies Finger),284,1869.29,20
+Banana,244,2896.54,19
+Bottle gourd,225,1280.92,18
+Bitter gourd,220,2633.5,22
+Cucumbar(Kheera),213,1675.18,22
+Pumpkin,206,1171.33,17
+Paddy(Dhan)(Common),202,1738.22,15
+Rice,189,2858.61,12
+Cauliflower,184,2481.2,21
+Bengal Gram(Gram)(Whole),183,4380.21,10
+Cabbage,180,2181.3,21
+Mango,166,3029.19,17
+Apple,160,7840.58,17
+Mustard,149,3656.41,7
